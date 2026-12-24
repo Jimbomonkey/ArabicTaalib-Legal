@@ -18,7 +18,7 @@ Google handles downloads and payments under its own [privacy policy](https://pol
 
 ## Contacting us
 
-If you have any questions about privacy, please email us at arabictaalib@gmail.com. We only use your email address to reply to you.
+If you have any questions about privacy, please email us at <arabictaalib@gmail.com>. We only use your email address to reply to you.
 
 ## Changes
 

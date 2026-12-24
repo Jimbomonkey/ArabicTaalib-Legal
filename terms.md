@@ -7,7 +7,7 @@ Effective date: 23rd December 2026
 ArabicTaalib is provided by Jimbomonkey of Jimbomonkey Productions ("we", "us", "our"), a sole trader based in the United Kingdom.
 
 - Address: see “About the developer” under “App support” on the App’s [Google Play listing](https://play.google.com/store/apps/details?id=com.jimbomonkey.arabictaalib)
-- Email: arabictaalib@gmail.com
+- Email: <arabictaalib@gmail.com>
 
 ### 2. Accepting these terms
 
@@ -42,13 +42,13 @@ You may not:
 
 You buy the App through Google Play. Google processes the payment and its own refund policy applies, so most refund requests should go to Google Play first.
 
-If the App does not work as described, please contact us at arabictaalib@gmail.com and we will try to fix the problem. If we can’t fix it within a reasonable time, we will give you a refund.
+If the App does not work as described, please contact us at <arabictaalib@gmail.com> and we will try to fix the problem. If we can’t fix it within a reasonable time, we will give you a refund.
 
 ### 6. Accuracy of learning content
 
 We work hard to make the Arabic vocabulary, translations, diacritics, plurals, transliterations, roots and verb forms in the App accurate. Even so, mistakes can happen, and meanings can differ between dialects and contexts.
 
-Please check important material with a teacher or other trusted source. If you find an error, tell us at arabictaalib@gmail.com and we will look into it.
+Please check important material with a teacher or other trusted source. If you find an error, tell us at <arabictaalib@gmail.com> and we will look into it.
 
 ### 7. Intellectual property
 
@@ -82,6 +82,6 @@ We may update these terms from time to time, for example when the law changes or
 
 ### 13. Questions and governing law
 
-If you have a question or a problem with the App, please email us at arabictaalib@gmail.com. We aim to reply as soon as we can and will do our best to sort it out.
+If you have a question or a problem with the App, please email us at <arabictaalib@gmail.com>. We aim to reply as soon as we can and will do our best to sort it out.
 
 These terms are governed by the law of England and Wales. You also keep any consumer protections that apply where you live.
